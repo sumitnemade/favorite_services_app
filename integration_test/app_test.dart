@@ -81,7 +81,7 @@ void main() {
       // Wait for services to load
       await tester.pumpAndSettle(const Duration(seconds: 3));
 
-t       // Find and tap a favorite button within service cards
+      // Find and tap a favorite button within service cards
       final serviceCards = find.byType(Card);
       if (serviceCards.evaluate().isNotEmpty) {
         final firstCard = serviceCards.first;
